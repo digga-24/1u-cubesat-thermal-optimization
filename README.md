@@ -45,7 +45,7 @@ The solar generation profile is switched according to the orbit mask, so power i
 The peak generated power is estimated with:
 
 $$
-P_{\text{gen}} = N_{\text{panels}} \, \eta \, k_{\text{packing}} \, G_s \, A_{\text{face}}
+P_{\text{gen}} = N_{\text{panels}} \eta k_{\text{packing}} G_s A_{\text{face}}
 $$
 
 Using the current parameters (3 panels, 30% efficiency, 75% packing factor, 1361 W/m² irradiance and 0.01 m² per panel), this gives approximately 9.19 W during sunlight.
