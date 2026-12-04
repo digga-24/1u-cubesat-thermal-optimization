@@ -113,7 +113,7 @@ For each configuration, the script runs the Simulink model and evaluates the fol
 
 The average heater power is calculated during Safe Mode, which is forced to start after five orbits (`t_safe = 27,000 s`). The selected configuration is the valid grid point with the lowest average heater power. It is therefore the best point in the grid that was tested, not necessarily a global optimum outside the selected parameter ranges.
 
-The script prints the selected `f`, `R_cond` and average heater power. It also exports `tradeoff_heatmap.png` and `optimal_timeseries.png` in the current MATLAB working directory.
+The script prints the selected `f`, `R_cond` and average heater power. It also exports `tradeoff_heatmap.png` and `optimal_timeseries.png` in the `figures` directory.
 
 The following plots show the results for `simSize = 15` (15 values each for `f` and `R_cond`, resulting in 225 simulations). The selected configuration is `f_opt = 0.37`, `R_opt = 1.0 K/W`, with an average heater power of `P_avg = 0.559 W`.
 ![Time Domain Plots](figures/optimal_timeseries.png)
